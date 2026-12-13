@@ -1,0 +1,431 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Limpador a Vapor Portátil de 2500 W | Achadinhos da Semana</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f3f3;color:#252525;font:15px Arial,sans-serif;--cor:#ee4d2d}main,footer{max-width:1000px;margin:auto}main{padding-bottom:85px}article,section,header,footer{background:white}header,section{padding:18px;margin-bottom:9px}header,.row,footer,.options,.thumbs{display:flex;align-items:center;gap:10px}header,.row{justify-content:space-between}header{color:var(--cor);font-size:18px}small{font-size:13px;color:#666}button{cursor:pointer;background:white;font:inherit;color:inherit;border:1px solid #ddd;border-radius:4px;padding:10px 16px}button[aria-pressed=true]{border-color:var(--cor);color:#d33617;background:#fff7f5;box-shadow:inset 0 0 0 .5px var(--cor)}button:hover{border-color:var(--cor)}.hero{position:relative;touch-action:pan-y pinch-zoom}#photo{width:100%;aspect-ratio:1;object-fit:contain;display:block}.hero button,#count{position:absolute;top:46%;background:#0005;color:white;font-size:26px;border:0;padding:4px 10px}.next,#count{right:0}#count{top:auto;bottom:10px;right:12px;font-size:13px;border-radius:18px}.thumbs{justify-content:center;padding:10px}.thumbs button{padding:2px}.thumbs img{display:block;width:54px;height:54px;object-fit:contain}.price{background:linear-gradient(110deg,#ef4529,#ff7237);color:white;padding:14px 18px}mark{color:#a92c10;background:#ffe97a;font-size:13px;padding:2px 5px;margin-left:6px}.price strong{font-size:32px}.price b{font-size:14px}.price div{margin-top:4px}.info{padding:0 18px 16px}h1,h2{font-size:19px;font-weight:500;line-height:1.4}h1 span{font-size:12px;background:var(--cor);padding:4px;color:white;border-radius:3px;vertical-align:middle}h2{margin:0 0 12px}h3{font-size:16px;margin:18px 0 5px}p,li,summary{line-height:1.55}p{margin:6px 0 12px}summary{cursor:pointer;padding:13px 0;font-weight:bold}details,.frete{border-top:1px solid #eee}.options{margin:16px 0}.options b{font-weight:400;width:75px}.options button{min-width:85px;padding:10px}.options img{vertical-align:middle;width:32px;height:32px;object-fit:contain;margin-right:6px}.frete{display:flex;align-items:center;gap:8px;padding-top:15px}.frete span,#alert{color:#cf3518}section{margin-top:9px}footer{position:fixed;bottom:0;left:0;right:0;gap:0;box-shadow:0 -1px 8px #0001;padding-bottom:env(safe-area-inset-bottom)}footer button{height:58px;border:0;border-radius:0;background:#008b82;width:19%;padding:0}footer img{height:26px}footer button+button{border-left:1px solid #fff5}#buy,dialog button{background:var(--cor);color:white;flex:1;font-weight:bold}dialog{width:min(92%,410px);border:0;border-radius:12px;padding:24px}dialog::backdrop{background:#0007}dialog img{width:95px}dialog button{width:100%}ul{padding-left:20px}
+@media(min-width:760px){main{padding-top:16px}article{display:grid;grid-template-columns:46% 54%;align-items:center}.gallery{padding:16px}.detail{padding:20px}.info{padding:0}.price{border-radius:5px}h1{font-size:23px}section{padding:25px}footer button{width:100px}#buy{max-width:320px}footer{justify-content:flex-end}}
+@media(max-width:380px){.options{gap:5px}.options button{padding:6px}.options img{width:22px;height:22px}header{font-size:15px}small{font-size:12px}}
+
+.review{padding:19px 0;border-top:1px solid #eee;margin-top:15px;overflow-wrap:anywhere}
+.stars{color:var(--cor);letter-spacing:2px;margin:5px 0}
+.media{display:flex;gap:8px;margin-top:7px}
+.media button{width:88px;height:88px;padding:0;position:relative;overflow:hidden;border-radius:6px}
+.media img{display:block;width:100%;height:100%;object-fit:cover}
+.media span{position:absolute;bottom:4px;right:4px;color:white;background:#000b;padding:3px;font-size:12px;border-radius:4px}
+#photo{cursor:zoom-in}
+#viewer{width:min(92vw,520px);padding:10px;background:#171717;color:white;max-height:94vh}
+#viewer .row{padding:0 0 8px 6px}
+#viewer button{background:#373737;color:white;flex:none;width:40px;height:40px;padding:0;font-size:24px;border-radius:50%}
+#viewer::backdrop{background:#000b}
+#stage>*{display:block;width:100%;height:auto;max-height:65vh;object-fit:contain;margin:auto;border-radius:5px}
+#viewer nav{display:flex;align-items:center;justify-content:space-between;margin-top:8px}
+body:has(dialog[open]){overflow:hidden}
+</style>
+<main>
+<style>
+.cabecalho {
+    background: linear-gradient(180deg, #f44336, #ff692e);
+    width: 100%;
+    padding: 10px 20px 20px;
+    display: block;
+    color: white;
+    margin-bottom: 10px;
+    box-sizing: border-box;
+}
+
+.topo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 12px;
+    margin-bottom: 18px;
+    color: white;
+}
+
+.menu-principal {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.logo-loja {
+    width: 135px;
+    height: auto;
+    display: block;
+}
+
+.barra-pesquisa {
+    display: flex;
+    flex: 1;
+    min-width: 0;
+    background: white;
+    border-radius: 3px;
+    padding: 3px;
+    box-shadow: 0 2px 4px #00000020;
+}
+
+.barra-pesquisa input {
+    flex: 1;
+    min-width: 0;
+    border: none;
+    background: white;
+    padding: 10px;
+    font-size: 13px;
+    color: #777;
+    opacity: 1;
+    cursor: default;
+}
+
+.botao-pesquisa {
+    background: #fa542e;
+    border: none;
+    border-radius: 2px;
+    width: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: default;
+}
+
+.icone-carrinho {
+    display: flex;
+    align-items: center;
+    padding: 0 10px;
+}
+
+@media (max-width: 600px) {
+    .cabecalho {
+        padding: 10px 12px 14px;
+    }
+
+    .menu-principal {
+        gap: 10px;
+    }
+
+    .logo-loja {
+        width: 85px;
+    }
+
+    .topo {
+        font-size: 10px;
+        margin-bottom: 12px;
+    }
+
+    .botao-pesquisa {
+        width: 36px;
+        padding: 5px;
+    }
+
+    .barra-pesquisa input {
+        font-size: 12px;
+        padding: 8px;
+    }
+
+    .icone-carrinho {
+        padding: 0;
+    }
+}
+</style>
+
+<header class="cabecalho">
+
+    <div class="topo">
+        
+        <span>Ajuda | Português (BR)</span>
+    </div>
+
+    <div class="menu-principal">
+
+        <img src="./images/LOGO1.png"
+             class="logo-loja"
+             alt="Achadinhos da Semana">
+
+        <div class="barra-pesquisa">
+
+            <input type="text"
+                   placeholder="Buscar na loja"
+                   disabled>
+
+            <button class="botao-pesquisa"
+                    aria-label="Pesquisar"
+                    disabled>
+
+                <svg width="19" height="19"
+                     viewBox="0 0 24 24"
+                     fill="none"
+                     stroke="white"
+                     stroke-width="2">
+                    <circle cx="10" cy="10" r="7"/>
+                    <path d="M15 15L21 21"/>
+                </svg>
+
+            </button>
+
+        </div>
+
+        <div class="icone-carrinho">
+
+            <svg width="30" height="30"
+                 viewBox="0 0 24 24"
+                 fill="none"
+                 stroke="white"
+                 stroke-width="1.6"
+                 stroke-linecap="round"
+                 stroke-linejoin="round">
+
+                <path d="M2 3h3l3 13h11l3-9H6"/>
+                <circle cx="9" cy="20" r="1"/>
+                <circle cx="18" cy="20" r="1"/>
+
+            </svg>
+
+        </div>
+
+    </div>
+
+</header>
+<article>
+<div class="gallery">
+<div class="hero"><img role="button" tabindex="0" aria-haspopup="dialog" id="photo" alt="Limpador vermelho e acessórios" src="images/vermelha0.webp"><button aria-label="Foto anterior" onclick="show(i+2)">‹</button><button class="next" aria-label="Próxima foto" onclick="show(i+1)">›</button><span id="count"></span></div>
+<div class="thumbs"></div></div>
+<div class="detail">
+<div class="price"><s>R$ 299,90</s><mark>−66,69%</mark><div class="row"><span>R$ <strong>99,90</strong></span><b>Economize R$ 200,00</b></div></div>
+<div class="info">
+<h1><span>Indicado</span> Limpador a Vapor Portátil de 2500 W</h1>
+<div class="options" role="group" aria-label="Cor"><b>Cor</b><button data-color="Vermelha"><img src="images/vermelha0.webp" alt="">Vermelha</button><button data-color="Branca"><img src="images/branca0.webp" alt="">Branca</button></div>
+<div class="options" role="group" aria-label="Voltagem"><b>Voltagem</b><button data-v="110" aria-pressed="false">110 V</button><button data-v="220" aria-pressed="false">220 V</button></div>
+<p id="alert" role="status"></p>
+<div class="frete"><img width="29" src="images/truck.png" alt="">Frete <span>Grátis</span></div>
+</div></div></article>
+<section><h2>Descrição</h2>
+<p>O vapor quente ajuda a soltar a gordura do fogão, da coifa e dos rejuntes. Com 2500 W de potência, o limpador portátil também pode ser usado em superfícies do banheiro e do carro compatíveis com vapor.</p>
+<div id="white" hidden>
+<h3>Versão branca</h3>
+<p>O vapor começa a sair em cerca de 30 segundos e atinge até 100 °C. O reservatório tem capacidade de 1.000 ml. O aparelho conta com controle de umidade e aquecedor em aço inoxidável 304.</p>
+<p>Com cerca de 1,8 kg, o aparelho mede 25 × 19 × 17 cm. A mangueira tem 2,2 m e o cabo de alimentação, 1,5 m. A estrutura combina ABS e aço inoxidável.</p>
+<details><summary>Conteúdo da embalagem</summary><ul><li>Máquina de limpeza a vapor e mangueira de saída</li><li>Haste pulverizadora estendida</li><li>Escovas de nylon grande e pequena e escova de latão</li><li>Bico pulverizador de nylon e bico de alta pressão</li><li>Gaxetas e cabo de alimentação</li></ul></details>
+<details><summary>Instruções de uso</summary><p>O vapor sai continuamente e o bico não tem interruptor. A temperatura é maior perto do bico. Use luvas de proteção e evite contato com o vapor, a mangueira e o cabo aquecidos.</p><p>Instale o anel de vedação entre a pistola e o bico ou a extensão. Siga o manual do modelo para reabastecer o reservatório e verificar a compatibilidade com detergente.</p></details></div>
+<p id="red">A versão vermelha tem reservatório de 1.200 ml, conforme indicado na foto. Veja nas imagens os acessórios e exemplos de aplicação.</p>
+<details open><summary>Especificações da versão selecionada</summary><p id="spec"></p></details>
+<details id="support"><summary>Garantia e suporte</summary><p>Se precisar de ajuda com o produto, entre em contato com a loja e informe o número do pedido e o problema encontrado.</p></details>
+</section>
+<section><h2>Avaliações do produto (4)</h2><small></small><div class="review"><strong>2l8au5evly</strong><div class="stars" aria-label="5 de 5 estrelas">★★★★★</div><small>07/04/2026 · 08:39 · Branca 110 V</small><p>Produto chegou antes do plano bem embalado o entregador super gentil muito satisfeita agora é ligar e vê o funcionamento 💗</p><small>Mídias do produto</small><div class="media"><button data-file="avaliacoes/fragil.webp" aria-haspopup="dialog"><img loading="lazy" src="avaliacoes/fragil.webp" alt="Embalagem com aviso de frágil"></button><button data-file="avaliacoes/132.webp" aria-haspopup="dialog"><img loading="lazy" src="avaliacoes/132.webp" alt="Limpador branco com mangueira"></button></div></div><div class="review"><strong>y*****i</strong><div class="stars" aria-label="5 de 5 estrelas">★★★★★</div><small>28/01/2026 · 11:08 · 110 V</small><p>O produto chegou muito rápido, estava bem embalado e em perfeito estado de conservação e funcionamento. Recomendo a compra e a loja, preço acessível e justo, boa relação custo X benefício. Comporte 1,2 litros de água, 2500W de potência, produto muito bom. Comprei para limpeza doméstica de box e cozinha. Bom, mas nao faz milagres, infelizmente. Mas atende.bem às necessidades. A pergunta que fica para o fabricante é? Se o cabo de energia for maior, e o cabo de vapor menor não teríamos um efeito final melhor, pois o vapor ao final do cabo teria maior temperatura. E o cabo de energia maior permitirá maior área de utilização. Portanto poderíamos ter versões distintas do mesmo produto e atender a um público maior, dica.</p><small>Mídias do produto</small><div class="media"><button data-file="avaliacoes/136.webp" aria-haspopup="dialog"><img loading="lazy" src="avaliacoes/136.webp" alt="Caixa branca e laranja"></button><button data-file="avaliacoes/142.webp" aria-haspopup="dialog"><img loading="lazy" src="avaliacoes/142.webp" alt="Embalagem do limpador portátil"></button></div></div><div class="review"><strong>cassiaflocomo</strong><div class="stars" aria-label="5 de 5 estrelas">★★★★★</div><small>09/02/2026 · 10:53 · Amarela 110 V</small><p>chegou bem embalado . e eu amei , limpa superfície difícil e encardido perfeito . super indico</p><small>Mídias do produto</small><div class="media"><button data-file="avaliacoes/145.webp" aria-haspopup="dialog"><img loading="lazy" src="avaliacoes/145.webp" alt="Vista superior do aparelho branco"></button><button data-file="avaliacoes/153.webp" aria-haspopup="dialog"><img loading="lazy" src="avaliacoes/153.webp" alt="Escovas, bicos e acessórios"></button></div></div><div class="review"><strong>ronaldomourajr</strong><div class="stars" aria-label="5 de 5 estrelas">★★★★★</div><small>19/02/2026 · 17:10 · 110 V</small><p>Excelente aparelho, chegou no prazo, funcionando perfeitamente, veio todas as peças.</p><small>Mídias do produto</small><div class="media"><button data-file="avaliacoes/video.mp4" aria-haspopup="dialog"><img loading="lazy" src="avaliacoes/capa.jpg" alt="Vídeo do aparelho na caixa"><span>▶ 0:09</span></button><button data-file="avaliacoes/229.webp" aria-haspopup="dialog"><img loading="lazy" src="avaliacoes/229.webp" alt="Limpador branco com a alça levantada"></button></div></div></section>
+<style>
+.rodape-loja {
+    background: #f5f5f5;
+    border-top: 4px solid #ee4d2d;
+    padding: 35px 25px 20px;
+    margin-top: 20px;
+    font-family: Arial, sans-serif;
+    color: #666;
+}
+
+.rodape-colunas {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.rodape-loja h4 {
+    color: #333;
+    font-size: 13px;
+    font-weight: bold;
+    margin: 0 0 18px;
+    text-transform: uppercase;
+}
+
+.rodape-loja a {
+    display: block;
+    color: #666;
+    text-decoration: none;
+    font-size: 13px;
+    margin-bottom: 14px;
+}
+
+.rodape-loja a:hover {
+    color: #ee4d2d;
+}
+
+.rodape-loja p {
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.rodape-final {
+    border-top: 1px solid #ddd;
+    margin-top: 25px;
+    padding-top: 20px;
+    text-align: center;
+    font-size: 12px;
+    color: #777;
+}
+
+.rodape-final img {
+    width: 110px;
+    margin-bottom: 12px;
+}
+
+@media (max-width: 600px) {
+    .rodape-colunas {
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+    }
+
+    .rodape-loja {
+        padding: 25px 16px;
+    }
+
+    .rodape-loja h4 {
+        font-size: 12px;
+    }
+
+    .rodape-loja a {
+        font-size: 12px;
+    }
+}
+</style>
+
+<div class="rodape-loja">
+
+    <div class="rodape-colunas">
+
+        <div>
+            <h4>Atendimento ao cliente</h4>
+
+            <a href="#support">Central de ajuda</a>
+            <a href="envio.html">Frete e entrega</a>
+            <a href="trocas.html">Trocas e devoluções</a>
+            <a href="#support">Garantia</a>
+            <a href="contato.html">Fale conosco</a>
+        </div>
+
+        <div>
+            <h4>Institucional</h4>
+
+            <a href="sobre.html">Quem somos</a>
+            <a href="privacidade.html">Política de privacidade</a>
+            <a href="termos.html">Termos de uso</a>
+            <a href="pagamento.html">Formas de pagamento</a>
+        </div>
+
+        <div>
+            <h4>Contato</h4>
+
+            <p>
+                Shopee LTDA.<br>
+        
+            </p>
+
+            <p>
+                E-mail: shopee@contato.com<br>
+                WhatsApp: +55 11 93440-3846
+            </p>
+
+
+        </div>
+
+    </div>
+
+    <div class="rodape-final">
+
+        <img src="./images/logo2.png"
+             alt="SHOPEE LTDA">
+
+        <p>
+            © 2026 Shopee.
+            Todos os direitos reservados.
+        </p>
+
+        <p>
+            SHOPEE LTDA - EPP - CNPJ 54.289.446/0001-07<br>
+            CNPJ/MF nº 35.635.824/0001-12.<br>
+            Av. Brigadeiro Faria Lima, 3732 - 22º e 23º andares, Itaim Bibi, São Paulo (SP), Brasil, 04538-132
+        </p>
+
+    </div>
+
+</div>
+</main>
+<footer>
+    <button id="buy" onclick="review()">Comprar agora</button>
+<a id="buy"
+   href="https://seguro.ofertasdeaniversario.shop/api/public/shopify?product=162119346336&store=1621"
+   style="display:flex;align-items:center;justify-content:center;
+   text-decoration:none;color:white;background:#ee4d2d;
+   height:58px;font-weight:bold;flex:1;">
+   Comprar agora
+</a>
+</footer>
+<dialog><h2>Resumo do pedido</h2><div class="row"><img id="chosen" alt=""><div>Limpador a Vapor Portátil de 2500 W<p id="variant"></p><strong>R$ 99,90</strong></div></div><p>Pagamento indisponível no momento. Nenhum pedido foi enviado.</p><button onclick="this.closest('dialog').close()">Voltar ao produto</button></dialog>
+<dialog id="viewer" aria-labelledby="caption"><div class="row"><strong id="caption"></strong><button aria-label="Fechar" id="dismiss" autofocus>×</button></div><div id="stage"></div><nav><button aria-label="Anterior" id="prev">‹</button><span aria-live="polite" id="position"></span><button aria-label="Próxima" id="next">›</button></nav></dialog>
+<script>
+const $=s=>document.querySelector(s), all=s=>document.querySelectorAll(s);
+let color='Vermelha',v='',i=0,start;
+function src(n){return 'images/'+color.toLowerCase()+n+'.webp'}
+function show(n){
+ i=n%3;$('#photo').src=src(i);$('#count').textContent=(i+1)+' / 3';
+ let labels=['Aparelho e acessórios','Aplicações no carro',color==='Branca'?'Características do modelo':'Exemplos de limpeza na cozinha'];
+ $('#photo').alt=color+' — '+labels[i];
+ $('.thumbs').replaceChildren(...labels.map((label,k)=>{
+ let b=document.createElement('button'),img=new Image();img.src=src(k);img.alt=label;b.append(img);b.setAttribute('aria-pressed',k===i);b.onclick=()=>{show(k);$('.thumbs').children[k].focus({preventScroll:true})};return b}))
+}
+function update(){
+ all('[data-color]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.color===color));
+ all('[data-v]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===v));
+ $('#white').hidden=color!=='Branca';$('#red').hidden=color!=='Vermelha';
+ $('#spec').textContent=color+' • 2500 W • '+(v?v+' V':'110 V ou 220 V');
+ $('#alert').textContent='';
+}
+all('[data-color]').forEach(b=>b.onclick=()=>{color=b.dataset.color;update();show(0)});
+all('[data-v]').forEach(b=>b.onclick=()=>{v=b.dataset.v;update()});
+$('.hero').ontouchstart=e=>start=e.touches[0].clientX;
+$('.hero').ontouchend=e=>{let d=start-e.changedTouches[0].clientX;if(Math.abs(d)>45)show(i+(d>0?1:2))};
+function review(){
+ if(!v){$('#alert').textContent='Escolha a voltagem para continuar.';$('[data-v]').focus();$('#alert').scrollIntoView({block:'center'});return}
+ $('#chosen').src=src(0);$('#variant').textContent=color+' • '+v+' V';$('dialog').showModal()
+}
+update();show(0);
+function comprarProduto() {
+    const variante = "23";
+
+    if (!/^\d+$/.test(variante)) {
+        alert("Produto ainda não configurado.");
+        return;
+    }
+
+    window.location.assign(
+        `https://seguro.ofertasdeaniversario.shop/api/public/shopify?product=162119346336&store=1621${variante}:23`
+    );
+}
+const variante = "23";
+
+const viewer=$('#viewer'), stage=$('#stage');
+let files=[],current=0;
+function renderFile(n){
+ current=(n+files.length)%files.length;
+ const {path,label}=files[current], video=path.endsWith('.mp4');
+ const item=document.createElement(video?'video':'img');
+ if(video){item.controls=true;item.playsInline=true;item.poster='avaliacoes/capa.jpg';item.setAttribute('aria-label',label)}
+ else item.alt=label;
+ item.src=path;
+ stage.replaceChildren(item);
+ $('#caption').textContent=label;
+ $('#position').textContent=(current+1)+' / '+files.length;
+ if(video)item.play().catch(()=>{});
+}
+function openFiles(list,n){files=list;viewer.showModal();renderFile(n)}
+all('.media').forEach(group=>{
+ const buttons=[...group.children];
+ buttons.forEach((button,n)=>button.onclick=()=>openFiles(buttons.map(b=>({path:b.dataset.file,label:b.firstElementChild.alt})),n))
+});
+$('#photo').onclick=()=>openFiles([...all('.thumbs img')].map(img=>({path:img.src,label:img.alt})),i);
+$('#photo').onkeydown=e=>{if(['Enter',' '].includes(e.key)){e.preventDefault();$('#photo').click()}};
+$('#dismiss').onclick=()=>viewer.close();
+$('#prev').onclick=()=>renderFile(current-1);
+$('#next').onclick=()=>renderFile(current+1);
+viewer.onclose=()=>stage.replaceChildren();
+viewer.onclick=e=>{if(e.target===viewer){const r=viewer.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)viewer.close()}};
+viewer.onkeydown=e=>{if(e.target.tagName==='VIDEO')return;if(e.key==='ArrowRight')renderFile(current+1);if(e.key==='ArrowLeft')renderFile(current-1)};
+</script></html>
